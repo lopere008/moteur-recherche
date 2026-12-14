@@ -1,0 +1,3 @@
+La tokenisation transforme une phrase en une liste de mots appelés tokens.
+On met les tokens en minuscule afin que "Chat" et "chat" soient considers identiques.
+Le moteur de recherche tokenise la requete avant de consulter l'index inverse.

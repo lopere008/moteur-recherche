@@ -1,0 +1,3 @@
+Le moteur de recherche est un programme qui trouve des documents pertinents parmi un corpus.
+Il utilise un index inverse pour retrouver rapidement les documents contenant un mot.
+L'index inverse est au coeur du moteur de recherche.

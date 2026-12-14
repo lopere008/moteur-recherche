@@ -1,0 +1,3 @@
+Une recherche sur plusieurs mots retourne les documents contenant tous les mots.
+On calcule l'intersection des listes de documents associees a chaque mot de la requete.
+Le resultat est trie par identifiant de document.
